@@ -1,0 +1,92 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  height: 100%;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  color: var(--color-text);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.backButton {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  padding: 0;
+  cursor: pointer;
+}
+
+.heading {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: var(--color-text);
+}
+
+.fieldLabel {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.input {
+  background: var(--color-surface);
+  border: none;
+  border-radius: 8px;
+  color: var(--color-text);
+  padding: 0.6rem;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--color-surface);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.toggle {
+  width: 1.4rem;
+  height: 1.4rem;
+  accent-color: var(--color-accent);
+}
+
+.startButton {
+  margin-top: auto;
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  border: none;
+  border-radius: 12px;
+  padding: 1rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+.segmentRow {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.segmentButton {
+  flex: 1;
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  padding: 0.6rem 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.segmentActive {
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+}

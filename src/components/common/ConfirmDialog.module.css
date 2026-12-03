@@ -1,0 +1,55 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 10, 20, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.box {
+  background: var(--color-surface);
+  border-radius: 12px;
+  padding: 1rem;
+  width: 85%;
+  max-width: 320px;
+  text-align: center;
+}
+
+.box h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.box p {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cancel,
+.confirm {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel {
+  background: #1f2a3f;
+  color: var(--color-text);
+}
+
+.confirm {
+  background: var(--color-danger-bg);
+  color: var(--color-danger-text);
+}
